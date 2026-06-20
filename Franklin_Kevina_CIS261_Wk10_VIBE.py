@@ -176,6 +176,8 @@ def search_student(students):
     if not matches:
         print(f"No students found matching '{query}'.")
         return
+        
+#I love this layout and did not consider making the presentation so pretty for simple data reports,
 
     print(f"\nFound {len(matches)} matching student(s):")
     print("--------------------------------------------------------------------------")
